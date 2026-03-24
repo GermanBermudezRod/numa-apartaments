@@ -64,7 +64,7 @@ const EditableFloorSections = ({
           className="text-center mb-12"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-            Niveles Residenciales
+            Nuestros Apartamentos
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Elija entre cuatro niveles distintivos, cada uno ofreciendo características únicas
