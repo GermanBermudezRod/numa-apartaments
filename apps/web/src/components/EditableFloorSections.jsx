@@ -114,9 +114,7 @@ const EditableFloorSections = ({
                             <CardTitle className="text-3xl font-bold text-foreground">
                               {floor.name}
                             </CardTitle>
-                            <Badge variant="secondary" className="text-sm">
-                              {floor.units} Unidades
-                            </Badge>
+                        
                           </div>
                           <CardDescription className="text-base text-muted-foreground">
                             {floor.description}
